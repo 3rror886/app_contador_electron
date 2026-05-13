@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contador simples</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 50px;
+        }
+        h1 {
+            color: #4db2ec;
+        }
+        #numFds {
+            font-size: 48px;
+            margin: 20px 0;
+        }
+        button {
+            font-size: 18px;
+            padding: 10px 20px;
+            margin: 0 10px;
+            background-color: #4db2ec;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #3a9ad9;
+        }
+    </style>
+</head>
+<body>
+    
+    <h1 style="color: #4db2ec;">Contador simples em HTML, CSS e JavaScript</h1>
+    
+    <h6 id="numFds">0</h6>
+
+    <button onclick="atualizarNum(-1)">Diminua</button>
+    <button onclick="atualizarNum(1)">Aumente</button>
+
+    <script>
+        let numero = 0;
+
+        function atualizarNum(valor) {
+            numero += valor
+            document.getElementById("numFds").textContent = numero
+        }
+
+    </script>
+
+</body>
+</html>
